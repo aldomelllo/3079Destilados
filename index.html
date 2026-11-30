@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3079 Destilados | Adega, Cachaças Artesanais &amp; Coquetelaria em Porto Velho - RO</title>
+  <meta name="description" content="Curadoria de destilados finos, cachaças artesanais premiadas, whiskies, gins, licores, xaropes, utensílios de bar e consultoria de coquetelaria em Porto Velho - RO." />
+  <meta name="theme-color" content="#090A0D" />
+
+  <!-- Favicon Inline em SVG Dourado 3079 -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23090A0D'/%3E%3Crect x='6' y='6' width='88' height='88' rx='18' fill='none' stroke='%23C89B3C' stroke-width='2.5'/%3E%3Ctext x='50' y='57' text-anchor='middle' font-family='Georgia, serif' font-weight='bold' font-size='28' fill='%23E5B95C'%3E3079%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Cormorant Garamond (editorial clássico de adega) + Plus Jakarta Sans (interface limpa) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cask: {
+              obsidian: '#090A0D',
+              night: '#111318',
+              graphite: '#16181F',
+              border: '#252834',
+              gold: '#C89B3C',
+              goldBright: '#E5B95C',
+              goldDeep: '#9E7623',
+              ivory: '#F8F6F0',
+              muted: '#A19E95'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          },
+          boxShadow: {
+            'gold-glow': '0 14px 34px -8px rgba(200, 155, 60, 0.35)',
+            'cellar': '0 24px 50px -15px rgba(0, 0, 0, 0.8)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Fundo noturno de adega / speakeasy com brilho âmbar sutil */
+    body {
+      background-color: #090A0D;
+      color: #F8F6F0;
+      background-image:
+        radial-gradient(circle at 82% 12%, rgba(200, 155, 60, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 12% 45%, rgba(200, 155, 60, 0.06) 0%, transparent 50%),
+        radial-gradient(circle at 85% 85%, rgba(158, 118, 35, 0.08) 0%, transparent 45%);
+    }
+
+    /* Botão em Dourado Envelhecido / Âmbar de Barril */
+    .btn-cask-gold {
+      background: linear-gradient(135deg, #E5B95C 0%, #C89B3C 55%, #9E7623 100%);
+      color: #090A0D;
+      transition: all 0.25s ease;
+    }
+    .btn-cask-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -6px rgba(200, 155, 60, 0.48);
+      filter: brightness(1.06);
+    }
+
+    /* Cartão sofisticado em grafite escuro */
+    .cellar-card {
+      background: rgba(22, 24, 31, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(37, 40, 52, 0.95);
+      transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .cellar-card:hover {
+      border-color: rgba(200, 155, 60, 0.55);
+      transform: translateY(-4px);
+      box-shadow: 0 22px 44px -15px rgba(200, 155, 60, 0.14);
+    }
+
+    /* Animação de entrada suave ao rolar */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Pulso discreto no botão flutuante do WhatsApp */
+    @keyframes waAmberPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45); }
+      70% { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+    }
+    .whatsapp-pulse {
+      animation: waAmberPulse 2.8s infinite;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-cask-gold selection:text-cask-obsidian overflow-x-hidden">
+
+  <!-- ==================== 1. MODAL DISCRETO DE MAIORIDADE (+18) ==================== -->
+  <div id="age-gate-modal" class="fixed inset-0 z-[100] bg-cask-obsidian/92 backdrop-blur-xl flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-cask-graphite border border-cask-gold/40 rounded-3xl p-7 sm:p-9 text-center shadow-cellar">
+      <!-- Logo no Modal -->
+      <div class="w-20 h-20 mx-auto mb-5 rounded-full p-0.5 bg-gradient-to-tr from-cask-goldDeep via-cask-goldBright to-cask-gold shadow-gold-glow">
+        <img
+          src="https://instagram.fpvh2-1.fna.fbcdn.net/v/t51.2885-19/472438161_910240491313391_6200480768484572511_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GJHVKBzvGCXh2zsDAF-9KUpoiAxWbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NzYuQzMifQ%3D%3D&_nc_ohc=Z3OGsP6HRREQ7kNvwGjiPC9&_nc_oc=AdoOZyPEmCYHO4Xtq9IrxhgN8Yq85L4WmvXxEXNfSdcPcm1ngG5AscOhgFIDwIrgQHVBd6zMJD6zrye7fX5BK9h3&_nc_zt=24&_nc_ht=instagram.fpvh2-1.fna&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU3NXAynGg4je2GZgwffoHEQVE900GoGtb0w7phSg8xXg&oe=6B13A9C8"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          alt="Logo 3079 Destilados"
+          class="w-full h-full object-cover rounded-full bg-cask-obsidian"
+        />
+        <svg viewBox="0 0 100 100" class="hidden w-full h-full rounded-full bg-cask-obsidian" role="img" aria-label="3079 Destilados">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#C89B3C" stroke-width="2" />
+          <text x="50" y="53" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="26" fill="#E5B95C">3079</text>
+          <text x="50" y="68" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="7.5" fill="#F8F6F0" letter-spacing="1.5">DESTILADOS</text>
+        </svg>
+      </div>
+
+      <span class="text-xs font-semibold uppercase tracking-[0.25em] text-cask-goldBright">Verificação de Idade</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cask-ivory mt-2">
+        Você tem 18 anos ou mais?
+      </h2>
+      <p class="text-sm text-cask-muted mt-3 leading-relaxed">
+        O conteúdo da <strong class="text-cask-ivory">3079 Destilados</strong> é destinado exclusivamente a maiores de 18 anos. Apreciamos o consumo consciente e responsável.
+      </p>
+
+      <div id="age-under-msg" class="hidden mt-4 p-3 rounded-xl bg-red-950/60 border border-red-500/40 text-xs text-red-200">
+        Acesso restrito a maiores de 18 anos conforme a legislação brasileira.
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 mt-7">
+        <button type="button" id="age-no-btn"
+                class="py-3.5 px-4 rounded-xl bg-cask-night border border-cask-border hover:border-cask-muted text-cask-muted hover:text-cask-ivory text-sm font-semibold transition-colors">
+          Sou menor de 18
+        </button>
+        <button type="button" id="age-yes-btn"
+                class="btn-cask-gold py-3.5 px-4 rounded-xl text-sm font-bold shadow-gold-glow">
+          Sim, tenho +18
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. NAVBAR FIXA MINIMALISTA ==================== -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-cask-obsidian/90 backdrop-blur-lg border-b border-cask-border/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Logo Oficial 3079 Destilados (com fallback SVG dourado) -->
+      <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none" aria-label="3079 Destilados - Início">
+        <div class="relative w-12 h-12 sm:w-13 sm:h-13 rounded-full p-0.5 bg-gradient-to-tr from-cask-goldDeep via-cask-goldBright to-cask-gold shadow-sm flex-shrink-0 group-hover:scale-105 transition-transform">
+          <img
+            src="https://instagram.fpvh2-1.fna.fbcdn.net/v/t51.2885-19/472438161_910240491313391_6200480768484572511_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GJHVKBzvGCXh2zsDAF-9KUpoiAxWbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NzYuQzMifQ%3D%3D&_nc_ohc=Z3OGsP6HRREQ7kNvwGjiPC9&_nc_oc=AdoOZyPEmCYHO4Xtq9IrxhgN8Yq85L4WmvXxEXNfSdcPcm1ngG5AscOhgFIDwIrgQHVBd6zMJD6zrye7fX5BK9h3&_nc_zt=24&_nc_ht=instagram.fpvh2-1.fna&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU3NXAynGg4je2GZgwffoHEQVE900GoGtb0w7phSg8xXg&oe=6B13A9C8"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            alt="Logo Oficial 3079 Destilados"
+            class="w-full h-full object-cover rounded-full bg-cask-obsidian"
+          />
+          <svg viewBox="0 0 100 100" class="hidden w-full h-full rounded-full bg-cask-obsidian" role="img" aria-label="3079 Destilados">
+            <circle cx="50" cy="50" r="44" fill="none" stroke="#C89B3C" stroke-width="2.5" />
+            <text x="50" y="52" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="25" fill="#E5B95C">3079</text>
+            <text x="50" y="67" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="7" fill="#F8F6F0" letter-spacing="1.4">DESTILADOS</text>
+          </svg>
+        </div>
+
+        <div class="leading-tight">
+          <span class="font-serif text-2xl sm:text-[26px] font-bold tracking-wide text-cask-ivory block group-hover:text-cask-goldBright transition-colors">
+            3079 <span class="text-cask-gold">Destilados</span>
+          </span>
+          <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.22em] text-cask-muted block">
+            Adega &amp; Coquetelaria • PVH
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-cask-muted">
+        <a href="#curadoria" class="hover:text-cask-goldBright transition-colors">Curadoria</a>
+        <a href="#experiencias" class="hover:text-cask-goldBright transition-colors">Coquetelaria &amp; Bares</a>
+        <a href="#workshops" class="hover:text-cask-goldBright transition-colors">Workshops</a>
+        <a href="#sommelier" class="hover:text-cask-goldBright transition-colors">Pedido &amp; Sommelier</a>
+        <a href="#localizacao" class="hover:text-cask-goldBright transition-colors">Localização</a>
+      </nav>
+
+      <!-- Botão CTA WhatsApp + Menu Mobile -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20atendimento."
+           target="_blank" rel="noopener noreferrer"
+           class="btn-cask-gold font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-xl inline-flex items-center gap-2 shadow-gold-glow">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span class="hidden sm:inline">Atendimento WhatsApp</span>
+          <span class="sm:hidden">Pedir</span>
+        </a>
+
+        <!-- Menu Mobile -->
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menu"
+                class="lg:hidden p-2.5 rounded-xl bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-colors">
+          <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cask-night border-b border-cask-border px-6 py-5 space-y-3">
+      <a href="#curadoria" class="mobile-link block py-2 text-base font-medium text-cask-ivory hover:text-cask-goldBright">Nossa Curadoria (+50 Rótulos)</a>
+      <a href="#experiencias" class="mobile-link block py-2 text-base font-medium text-cask-ivory hover:text-cask-goldBright">Coquetelaria &amp; Bares (B2B)</a>
+      <a href="#workshops" class="mobile-link block py-2 text-base font-medium text-cask-ivory hover:text-cask-goldBright">Workshops "Drinks em Casa"</a>
+      <a href="#sommelier" class="mobile-link block py-2 text-base font-medium text-cask-goldBright font-semibold">Montar Pedido / Sommelier</a>
+      <a href="#localizacao" class="mobile-link block py-2 text-base font-medium text-cask-ivory hover:text-cask-goldBright">Localização • Lagoinha, PVH</a>
+    </div>
+  </header>
+
+  <!-- ==================== 3. HERO SECTION EDITORIAL (SPEAKEASY / ADEGA) ==================== -->
+  <section id="inicio" class="relative pt-32 pb-20 sm:pt-40 sm:pb-28 overflow-hidden">
+    <!-- Imagem de Fundo Editorial de Coquetelaria & Destilados -->
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1800&q=80"
+        onerror="this.onerror=null;this.src='https://placehold.co/1600x900/090A0D/C89B3C?text=3079+Destilados';"
+        alt="Coquetelaria fina e destilados selecionados na 3079 Destilados em Porto Velho"
+        class="w-full h-full object-cover object-center opacity-30"
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-cask-obsidian via-cask-obsidian/92 to-cask-obsidian/65"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-cask-obsidian via-transparent to-cask-obsidian/80"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Coluna Principal -->
+        <div class="lg:col-span-7 reveal">
+          <!-- Selo Google 5.0 + Localização -->
+          <div class="inline-flex flex-wrap items-center gap-2.5 bg-cask-graphite/95 border border-cask-gold/40 px-4 py-2 rounded-full mb-7 shadow-md">
+            <span class="text-cask-goldBright font-bold text-sm">5.0 ★ no Google</span>
+            <span class="text-cask-border">•</span>
+            <span class="text-xs sm:text-sm font-medium text-cask-ivory">Lagoinha, Porto Velho - RO</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-6xl lg:text-[66px] font-bold tracking-tight text-cask-ivory leading-[1.06]">
+            A arte dos destilados finos e da <span class="italic text-cask-goldBright">alta coquetelaria.</span>
+          </h1>
+
+          <div class="w-24 h-1 bg-gradient-to-r from-cask-goldBright to-cask-goldDeep rounded-full my-6"></div>
+
+          <p class="text-base sm:text-lg text-cask-muted leading-relaxed max-w-2xl mb-9">
+            Mais de <strong class="text-cask-ivory">50 rótulos selecionados</strong> entre cachaças artesanais premiadas, whiskies single malt e blended, gins botânicos, licores importados, xaropes profissionais e utensílios de bar em Porto Velho.
+          </p>
+
+          <!-- CTAs Principais -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#curadoria"
+               class="btn-cask-gold font-bold px-8 py-4 rounded-xl inline-flex items-center justify-center gap-3 text-base shadow-gold-glow">
+              <span>Explorar Nossa Curadoria</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+
+            <a href="#sommelier"
+               class="px-7 py-4 rounded-xl bg-cask-graphite/90 border border-cask-border hover:border-cask-gold text-cask-ivory font-semibold text-base inline-flex items-center justify-center gap-2 transition-all">
+              <span>Falar com Especialista</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Card Editorial da Adega -->
+        <div class="lg:col-span-5 reveal">
+          <div class="cellar-card rounded-3xl p-6 sm:p-8 border-cask-gold/30 shadow-cellar relative overflow-hidden">
+            <div class="flex items-center justify-between border-b border-cask-border pb-4 mb-6">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.22em] text-cask-goldBright">Seleção Exclusiva</span>
+                <h2 class="font-serif text-2xl font-bold text-cask-ivory mt-0.5">O Universo 3079</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright text-xs font-semibold">
+                +50 Rótulos
+              </span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-cask-obsidian/70 border border-cask-border">
+                <span class="text-cask-goldBright font-serif text-xl font-bold mt-0.5">01</span>
+                <div>
+                  <h3 class="text-sm font-bold text-cask-ivory">Cachaças Artesanais &amp; Envelhecidas</h3>
+                  <p class="text-xs text-cask-muted mt-0.5">Armazenadas em amburana, carvalho europeu, bálsamo e jequitibá.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-cask-obsidian/70 border border-cask-border">
+                <span class="text-cask-goldBright font-serif text-xl font-bold mt-0.5">02</span>
+                <div>
+                  <h3 class="text-sm font-bold text-cask-ivory">Destilados Importados &amp; Licores</h3>
+                  <p class="text-xs text-cask-muted mt-0.5">Whiskies escoceses, bourbons, gins aromáticos, vodkas e licores finos.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-cask-obsidian/70 border border-cask-border">
+                <span class="text-cask-goldBright font-serif text-xl font-bold mt-0.5">03</span>
+                <div>
+                  <h3 class="text-sm font-bold text-cask-ivory">Insumos &amp; Utensílios de Bar</h3>
+                  <p class="text-xs text-cask-muted mt-0.5">Xaropes Monin/1883, bitters, coqueteleiras, dosadores e bailarina.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-cask-obsidian/70 border border-cask-border">
+                <span class="text-cask-goldBright font-serif text-xl font-bold mt-0.5">04</span>
+                <div>
+                  <h3 class="text-sm font-bold text-cask-ivory">Consultoria B2B &amp; Workshops</h3>
+                  <p class="text-xs text-cask-muted mt-0.5">Cartas de drinks para bares/restaurantes e cursos "Drinks em Casa".</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. CATÁLOGO INTERATIVO FILTRÁVEL ("NOSSA CURADORIA") ==================== -->
+  <section id="curadoria" class="py-20 sm:py-28 bg-cask-night/80 border-y border-cask-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-cask-goldBright">Adega &amp; Empório de Coquetelaria</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cask-ivory mt-2">
+            Nossa <span class="italic text-cask-goldBright">Curadoria</span>
+          </h2>
+          <p class="text-sm sm:text-base text-cask-muted mt-2 max-w-xl">
+            Filtre por categoria e adicione rótulos, insumos ou utensílios à sua lista de consulta rápida para verificar estoque e valores no WhatsApp.
+          </p>
+        </div>
+
+        <!-- Abas de Filtro -->
+        <div id="catalog-tabs" class="flex flex-wrap gap-2">
+          <button type="button" data-category="todos"
+                  class="cat-tab active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-cask-gold text-cask-obsidian transition-all">
+            Todos
+          </button>
+          <button type="button" data-category="cachacas"
+                  class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-all">
+            Cachaças Artesanais
+          </button>
+          <button type="button" data-category="whiskies"
+                  class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-all">
+            Whiskies &amp; Destilados
+          </button>
+          <button type="button" data-category="gins"
+                  class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-all">
+            Gins &amp; Licores
+          </button>
+          <button type="button" data-category="insumos"
+                  class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-all">
+            Xaropes &amp; Insumos
+          </button>
+          <button type="button" data-category="utensilios"
+                  class="cat-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-cask-graphite border border-cask-border text-cask-ivory hover:border-cask-gold transition-all">
+            Utensílios de Bar
+          </button>
+        </div>
+      </div>
+
+      <!-- Grade de Produtos Selecionados -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        
+        <!-- Card 1: Cachaças Artesanais -->
+        <article data-cat="cachacas" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Cachacas+Artesanais';"
+                alt="Cachaças Artesanais Premiadas na 3079 Destilados"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-cask-gold text-cask-obsidian text-[11px] font-bold uppercase tracking-wider">
+                Destaque da Adega
+              </span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Alambique &amp; Madeira</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Cachaças Artesanais Premiadas</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                Rótulos selecionados de Minas Gerais e do Brasil: Prata (descansada em inox/jequitibá) e Ouro envelhecidas em Amburana, Carvalho Francês, Bálsamo e Castanheira.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Notas sensoriais marcantes de baunilha, especiarias e mel</li>
+                <li>✦ Excelente opção para degustação pura ou presentes</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20conhecer%20os%20r%C3%B3tulos%20dispon%C3%ADveis%20de%20*Cacha%C3%A7as%20Artesanais*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Consultar Rótulos
+            </a>
+            <button type="button" data-item-name="Cachaças Artesanais (Amburana / Carvalho / Prata)"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2: Whiskies & Destilados -->
+        <article data-cat="whiskies" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Whiskies+e+Destilados';"
+                alt="Whiskies Single Malt, Blended e Bourbons"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Importados &amp; Clássicos</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Whiskies, Bourbons &amp; Vodkas</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                Single Malts escoceses, Blended 12 a 18 anos, Bourbons americanos, Vodkas ultra-purificadas, Tequilas e Runs envelhecidos para apreciadores exigentes.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Procedência garantida e armazenamento climatizado</li>
+                <li>✦ Rótulos para colecionadores, eventos e coquetelaria</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20consultar%20os%20r%C3%B3tulos%20de%20*Whiskies%20%26%20Destilados%20Importados*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Consultar Rótulos
+            </a>
+            <button type="button" data-item-name="Whiskies, Bourbons & Destilados Importados"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3: Gins & Licores -->
+        <article data-cat="gins" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Gins+e+Licores';"
+                alt="Gins Botânicos e Licores Finos"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Botânicos &amp; Aperitivos</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Gins Botânicos, Licores &amp; Vermutes</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                London Dry Gin, gins infusionados com botânicos amazônicos e cítricos, licores de laranja, café, amarula, vermutes italianos e aperitivos para Negroni e Spritz.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Base essencial para Gin Tônica, Negroni e Fitzgerald</li>
+                <li>✦ Rótulos nacionais premiados e clássicos europeus</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20consultar%20os%20r%C3%B3tulos%20de%20*Gins%2C%20Licores%20%26%20Vermutes*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Consultar Rótulos
+            </a>
+            <button type="button" data-item-name="Gins Botânicos, Licores & Vermutes"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 4: Xaropes & Insumos -->
+        <article data-cat="insumos" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1536935338788-846bb9981813?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Xaropes+e+Insumos';"
+                alt="Xaropes, Purês e Bitters para Coquetelaria"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Sabor &amp; Aroma</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Xaropes, Purês &amp; Bitters</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                Linha completa de xaropes (maçã verde, tangerina, gengibre, maracujá, grenadine, açúcar líquido), purês de frutas, Angostura Bitters, especiarias e frutas desidratadas.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Padronização profissional para bares e drinks em casa</li>
+                <li>✦ Diversos sabores à pronta entrega em Porto Velho</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20consultar%20os%20sabores%20de%20*Xaropes%2C%20Pur%C3%AAs%20%26%20Bitters*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Consultar Sabores
+            </a>
+            <button type="button" data-item-name="Xaropes, Purês de Frutas & Bitters"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 5: Utensílios de Bar -->
+        <article data-cat="utensilios" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1575037614876-c38a4d44f5b8?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Utensilios+de+Bar';"
+                alt="Utensílios Profissionais de Coquetelaria"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Ferramentas do Bartender</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Utensílios Profissionais de Bar</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                Coqueteleiras Boston e Cobbler em inox, dosadores duplos (jigger), colheres bailarina, coadores strainer, socadores (muddler), biqueiras e kits completos para presente.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Acabamento em inox, cobre e black matte</li>
+                <li>✦ Monte seu home bar completo em um só lugar</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20ver%20os%20modelos%20de%20*Utens%C3%ADlios%20Profissionais%20de%20Bar*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Consultar Kits
+            </a>
+            <button type="button" data-item-name="Utensílios Profissionais de Bar (Coqueteleira / Jigger / Bailarina)"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 6: Kits Presente & Corporativo -->
+        <article data-cat="cachacas whiskies gins" class="curadoria-item cellar-card rounded-3xl overflow-hidden flex flex-col justify-between">
+          <div>
+            <div class="relative h-52 bg-cask-obsidian overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=900&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/16181F/C89B3C?text=Presentes+e+Degustacao';"
+                alt="Kits de Presente e Degustação 3079 Destilados"
+                class="w-full h-full object-cover opacity-85 hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-graphite via-transparent to-transparent"></div>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-cask-goldBright">Curadoria sob Medida</span>
+              <h3 class="font-serif text-2xl font-bold text-cask-ivory mt-1 mb-2">Kits Presente &amp; Corporativo</h3>
+              <p class="text-sm text-cask-muted leading-relaxed mb-4">
+                Combinações personalizadas de cachaça artesanal ou destilado importado com taças, copos baixos, dosadores ou insumos para presentear clientes, sócios e amigos.
+              </p>
+              <ul class="space-y-1 text-xs text-cask-ivory/85 border-t border-cask-border pt-3">
+                <li>✦ Montagem personalizada conforme seu orçamento</li>
+                <li>✦ Atendimento consultivo para escolha do rótulo ideal</li>
+              </ul>
+            </div>
+          </div>
+          <div class="p-6 pt-0 flex gap-2.5">
+            <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Gostaria%20de%20montar%20um%20*Kit%20Presente%20/%20Corporativo*."
+               target="_blank" rel="noopener noreferrer"
+               class="btn-cask-gold flex-1 py-3 px-4 rounded-xl font-bold text-xs sm:text-sm text-center">
+              Montar Presente
+            </a>
+            <button type="button" data-item-name="Kit Presente / Corporativo Personalizado"
+                    class="add-order-btn px-3.5 py-3 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright font-bold text-xs transition-colors">
+              + Lista
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. EXPERIÊNCIAS B2B & WORKSHOPS "DRINKS EM CASA" ==================== -->
+  <section id="experiencias" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      
+      <!-- Bloco 1: Consultoria para Bares & Restaurantes (B2B) -->
+      <div class="cellar-card rounded-3xl p-7 sm:p-12 border-cask-gold/30 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 space-y-5">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright text-xs font-bold uppercase tracking-widest">
+              Soluções para Bares &amp; Restaurantes (B2B)
+            </span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cask-ivory leading-tight">
+              Eleve a carta de drinks e a margem do seu estabelecimento.
+            </h2>
+            <p class="text-base text-cask-muted leading-relaxed">
+              A <strong class="text-cask-ivory">3079 Destilados</strong> atua como parceira estratégica de bares, restaurantes, pubs e eventos em Porto Velho — unindo fornecimento recorrente de destilados e insumos com inteligência de coquetelaria.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+              <div class="p-4 rounded-2xl bg-cask-obsidian/80 border border-cask-border">
+                <p class="font-serif text-lg font-bold text-cask-goldBright">Carta Autoral</p>
+                <p class="text-xs text-cask-muted mt-1">Criação de drinks equilibrados, rentáveis e com ficha técnica.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cask-obsidian/80 border border-cask-border">
+                <p class="font-serif text-lg font-bold text-cask-goldBright">Treinamento</p>
+                <p class="text-xs text-cask-muted mt-1">Capacitação prática de bartenders e equipe de salão.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-cask-obsidian/80 border border-cask-border">
+                <p class="font-serif text-lg font-bold text-cask-goldBright">Abastecimento</p>
+                <p class="text-xs text-cask-muted mt-1">Reposição ágil de destilados, xaropes e utensílios.</p>
+              </div>
+            </div>
+            <div class="pt-3">
+              <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Tenho%20um%20bar/restaurante%20e%20gostaria%20de%20conversar%20sobre%20*Consultoria%20%26%20Fornecimento%20B2B*."
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-cask-gold font-bold text-sm px-7 py-4 rounded-xl inline-flex items-center gap-2.5 shadow-gold-glow">
+                <span>Agendar Consultoria Comercial</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative h-72 sm:h-96 rounded-2xl overflow-hidden border border-cask-border">
+              <img
+                src="https://images.unsplash.com/photo-1574096079513-d8259312b785?auto=format&fit=crop&w=1000&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/16181F/C89B3C?text=Consultoria+B2B';"
+                alt="Bartender preparando coquetel clássico em bar"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-obsidian/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <p class="font-serif text-xl font-bold text-cask-ivory">Padronização, agilidade e apresentação impecável.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco 2: Workshops "Drinks em Casa" -->
+      <div id="workshops" class="cellar-card rounded-3xl p-7 sm:p-12 reveal">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-5 order-2 lg:order-1">
+            <div class="relative h-72 sm:h-96 rounded-2xl overflow-hidden border border-cask-border">
+              <img
+                src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=80"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/16181F/C89B3C?text=Workshop+Drinks+em+Casa';"
+                alt="Workshop Drinks em Casa na 3079 Destilados"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-cask-obsidian/85 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <p class="font-serif text-xl font-bold text-cask-ivory">Aprenda técnicas reais de coquetelaria para receber bem.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5 order-1 lg:order-2">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright text-xs font-bold uppercase tracking-widest">
+              Experiência Prática • Vagas Limitadas
+            </span>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cask-ivory leading-tight">
+              Workshop <span class="italic text-cask-goldBright">"Drinks em Casa"</span>
+            </h2>
+            <p class="text-base text-cask-muted leading-relaxed">
+              Quer surpreender amigos e família preparando coquetéis clássicos e autorais com equilíbrio perfeito de gelo, diluição e aroma? Nossos workshops práticos ensinam do zero como usar os utensílios e harmonizar destilados.
+            </p>
+            <ul class="space-y-2 text-sm text-cask-ivory/90">
+              <li class="flex items-center gap-2.5"><span class="text-cask-goldBright">✦</span> Técnicas de batido, mexido e montado direto no copo</li>
+              <li class="flex items-center gap-2.5"><span class="text-cask-goldBright">✦</span> Degustação guiada de cachaças artesanais e destilados</li>
+              <li class="flex items-center gap-2.5"><span class="text-cask-goldBright">✦</span> Turmas reduzidas e edições especiais para grupos fechados</li>
+            </ul>
+            <div class="pt-3 flex flex-wrap gap-3">
+              <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Quero%20saber%20a%20data%20da%20pr%C3%B3xima%20turma%20do%20*Workshop%20Drinks%20em%20Casa*!"
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-cask-gold font-bold text-sm px-7 py-4 rounded-xl inline-flex items-center gap-2.5">
+                <span>Consultar Próxima Turma</span>
+              </a>
+              <a href="https://www.instagram.com/3079destilados/" target="_blank" rel="noopener noreferrer"
+                 class="px-6 py-4 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-ivory text-sm font-semibold inline-flex items-center gap-2 transition-colors">
+                <span>Ver Bastidores no @3079destilados</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 6. MONTADOR DE PEDIDO & ATENDIMENTO SOMMELIER ==================== -->
+  <section id="sommelier" class="py-20 sm:py-28 bg-cask-night/85 border-y border-cask-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="cellar-card rounded-3xl p-7 sm:p-12 border-cask-gold/40 shadow-cellar reveal">
+        
+        <div class="text-center max-w-xl mx-auto mb-9">
+          <span class="text-xs font-bold uppercase tracking-[0.24em] text-cask-goldBright">Atendimento Personalizado</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cask-ivory mt-2">
+            Pedido Rápido &amp; <span class="italic text-cask-goldBright">Sommelier</span>
+          </h2>
+          <p class="text-sm text-cask-muted mt-2">
+            Monte sua lista de consulta ou escolha o tipo de atendimento desejado. Enviamos sua solicitação formatada diretamente para o WhatsApp <strong class="text-cask-ivory">(69) 99303-3279</strong>.
+          </p>
+        </div>
+
+        <!-- Feedback Inline (sem alert) -->
+        <div id="order-feedback" class="hidden mb-6 p-4 rounded-xl bg-cask-gold/15 border border-cask-gold text-sm text-cask-ivory text-center"></div>
+
+        <form id="sommelier-order-form" class="space-y-6">
+          
+          <!-- Lista de Itens Adicionados pelo Usuário -->
+          <div class="bg-cask-obsidian/90 border border-cask-border rounded-2xl p-4 sm:p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-cask-goldBright">
+                Itens na Sua Lista de Consulta
+              </span>
+              <button type="button" id="clear-list-btn" class="text-xs text-cask-muted hover:text-cask-ivory underline">
+                Limpar lista
+              </button>
+            </div>
+            <div id="selected-items-list" class="space-y-2 text-sm text-cask-muted">
+              <p class="italic text-xs">Nenhum item selecionado ainda — você pode adicionar itens na Curadoria acima ou descrever o que procura abaixo.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <!-- Nome -->
+            <div>
+              <label for="customer-name" class="block text-xs font-bold uppercase tracking-wider text-cask-ivory mb-2">
+                Seu Nome
+              </label>
+              <input type="text" id="customer-name" required placeholder="Ex.: Rodrigo Mendes"
+                     class="w-full px-4 py-3.5 rounded-xl bg-cask-obsidian border border-cask-border text-cask-ivory placeholder:text-cask-muted/50 focus:outline-none focus:border-cask-gold text-sm" />
+            </div>
+
+            <!-- Modalidade de Atendimento -->
+            <div>
+              <label for="service-mode" class="block text-xs font-bold uppercase tracking-wider text-cask-ivory mb-2">
+                Modalidade de Atendimento
+              </label>
+              <select id="service-mode"
+                      class="w-full px-4 py-3.5 rounded-xl bg-cask-obsidian border border-cask-border text-cask-ivory font-medium focus:outline-none focus:border-cask-gold text-sm">
+                <option value="Retirada na Loja (Av. Raimundo Cantuária, 5662)">Retirada na Loja (Lagoinha, PVH)</option>
+                <option value="Delivery em Porto Velho - RO">Delivery em Porto Velho - RO</option>
+                <option value="Presente Corporativo / Kit Personalizado">Presente Corporativo / Kit Personalizado</option>
+                <option value="Consultoria / Fornecimento para Bar ou Restaurante">Consultoria / Fornecimento para Bar ou Restaurante</option>
+                <option value="Inscrição Workshop Drinks em Casa">Inscrição Workshop "Drinks em Casa"</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Observações / Rótulo específico -->
+          <div>
+            <label for="customer-notes" class="block text-xs font-bold uppercase tracking-wider text-cask-ivory mb-2">
+              Rótulo Específico, Ocasião ou Dúvida (Opcional)
+            </label>
+            <textarea id="customer-notes" rows="2" placeholder="Ex.: Procuro uma cachaça envelhecida em amburana para presente ou insumos para Gin Tônica..."
+                      class="w-full px-4 py-3 rounded-xl bg-cask-obsidian border border-cask-border text-cask-ivory placeholder:text-cask-muted/50 focus:outline-none focus:border-cask-gold text-sm"></textarea>
+          </div>
+
+          <button type="submit"
+                  class="btn-cask-gold w-full py-4 px-6 rounded-xl font-bold text-base shadow-gold-glow flex items-center justify-center gap-3">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+              <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+            </svg>
+            <span>Enviar Solicitação pelo WhatsApp</span>
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. LOCALIZAÇÃO & HORÁRIOS (LAGOINHA, PORTO VELHO - RO) ==================== -->
+  <section id="localizacao" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="mb-12 reveal">
+        <span class="text-xs font-bold uppercase tracking-[0.24em] text-cask-goldBright">Visite Nossa Loja</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-cask-ivory mt-2">
+          Localização &amp; <span class="italic text-cask-goldBright">Horários</span>
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        
+        <!-- Card de Informações -->
+        <div class="lg:col-span-5 cellar-card rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="space-y-6">
+            
+            <!-- Endereço Oficial -->
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-base font-bold text-cask-ivory">Endereço</h3>
+                <p class="text-sm text-cask-muted mt-1 leading-relaxed">
+                  Av. Raimundo Cantuária, nº 5662 - Sala 01<br />
+                  Bairro Lagoinha, Porto Velho - RO<br />
+                  CEP 76829-726
+                </p>
+                <button type="button" id="copy-address-btn"
+                        class="mt-2 inline-flex items-center gap-1.5 text-xs font-bold text-cask-goldBright hover:underline">
+                  <span id="copy-address-label">Copiar endereço completo</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Canais Diretos -->
+            <div class="flex items-start gap-4 border-t border-cask-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <h3 class="text-base font-bold text-cask-ivory">Contato &amp; Redes</h3>
+                <p class="text-sm text-cask-muted">
+                  WhatsApp: <a href="https://wa.me/5569993033279" target="_blank" rel="noopener noreferrer" class="text-cask-goldBright font-bold hover:underline">(69) 99303-3279</a>
+                </p>
+                <p class="text-sm text-cask-muted">
+                  Instagram: <a href="https://www.instagram.com/3079destilados/" target="_blank" rel="noopener noreferrer" class="text-cask-ivory hover:text-cask-goldBright transition-colors">@3079destilados</a>
+                </p>
+                <p class="text-sm text-cask-muted">
+                  Reputação: <span class="text-cask-goldBright font-bold">5.0 ★ no Google</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Horários de Funcionamento -->
+            <div class="flex items-start gap-4 border-t border-cask-border pt-6">
+              <div class="w-11 h-11 rounded-xl bg-cask-gold/15 border border-cask-gold/30 text-cask-goldBright flex items-center justify-center flex-shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="w-full">
+                <h3 class="text-base font-bold text-cask-ivory mb-2">Horário de Funcionamento</h3>
+                <ul class="space-y-1 text-sm text-cask-muted">
+                  <li class="flex justify-between">
+                    <span>Segunda a Sexta</span>
+                    <span class="font-semibold text-cask-ivory">09:00 às 19:00</span>
+                  </li>
+                  <li class="flex justify-between">
+                    <span>Sábado</span>
+                    <span class="font-semibold text-cask-ivory">09:00 às 18:00</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Botões Maps & Instagram -->
+          <div class="mt-8 pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="https://maps.app.goo.gl/5eH6Vo2zSGqN9WXm6"
+               target="_blank" rel="noopener noreferrer"
+               class="py-3.5 px-4 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-ivory text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-2 transition-all">
+              <span>Abrir no Google Maps</span>
+            </a>
+            <a href="https://www.instagram.com/3079destilados/"
+               target="_blank" rel="noopener noreferrer"
+               class="py-3.5 px-4 rounded-xl bg-cask-obsidian border border-cask-border hover:border-cask-gold text-cask-goldBright text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-2 transition-all">
+              <span>@3079destilados</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa Incorporado Oficial (Av. Raimundo Cantuária, 5662 - Lagoinha, Porto Velho - RO) -->
+        <div class="lg:col-span-7 min-h-[380px] sm:min-h-[450px] rounded-3xl overflow-hidden border border-cask-border bg-cask-graphite shadow-cellar reveal">
+          <iframe
+            title="Mapa de localização - 3079 Destilados em Porto Velho - RO"
+            src="https://maps.google.com/maps?q=Av.%20Raimundo%20Cantu%C3%A1ria%2C%205662%20-%20Lagoinha%2C%20Porto%20Velho%20-%20RO%2C%2076829-726&t=&z=17&ie=UTF8&iwloc=B&output=embed"
+            class="w-full h-full min-h-[380px] sm:min-h-[450px] border-0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. FOOTER EDITORIAL + AVISO +18 + CRÉDITOS ==================== -->
+  <footer class="bg-cask-obsidian border-t border-cask-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        
+        <!-- Logo Oficial no Rodapé -->
+        <div class="flex items-center gap-3.5">
+          <div class="w-13 h-13 rounded-full p-0.5 bg-gradient-to-tr from-cask-goldDeep via-cask-goldBright to-cask-gold flex-shrink-0">
+            <img
+              src="https://instagram.fpvh2-1.fna.fbcdn.net/v/t51.2885-19/472438161_910240491313391_6200480768484572511_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=GJHVKBzvGCXh2zsDAF-9KUpoiAxWbkULAAAB0j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy41NzYuQzMifQ%3D%3D&_nc_ohc=Z3OGsP6HRREQ7kNvwGjiPC9&_nc_oc=AdoOZyPEmCYHO4Xtq9IrxhgN8Yq85L4WmvXxEXNfSdcPcm1ngG5AscOhgFIDwIrgQHVBd6zMJD6zrye7fX5BK9h3&_nc_zt=24&_nc_ht=instagram.fpvh2-1.fna&_nc_ss=7b7a8&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU3NXAynGg4je2GZgwffoHEQVE900GoGtb0w7phSg8xXg&oe=6B13A9C8"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              alt="3079 Destilados"
+              class="w-12 h-12 object-cover rounded-full bg-cask-obsidian"
+            />
+            <svg viewBox="0 0 100 100" class="hidden w-12 h-12 rounded-full bg-cask-obsidian">
+              <circle cx="50" cy="50" r="44" fill="none" stroke="#C89B3C" stroke-width="2.5" />
+              <text x="50" y="52" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="700" font-size="25" fill="#E5B95C">3079</text>
+              <text x="50" y="67" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="7" fill="#F8F6F0" letter-spacing="1.4">DESTILADOS</text>
+            </svg>
+          </div>
+          <div>
+            <p class="font-serif text-xl font-bold text-cask-ivory leading-tight">3079 Destilados</p>
+            <p class="text-xs text-cask-muted">Adega, Cachaças Artesanais &amp; Coquetelaria em Porto Velho - RO</p>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <div class="flex flex-wrap justify-center gap-6 text-xs sm:text-sm font-medium text-cask-muted">
+          <a href="#curadoria" class="hover:text-cask-goldBright transition-colors">Curadoria</a>
+          <a href="#experiencias" class="hover:text-cask-goldBright transition-colors">Bares &amp; B2B</a>
+          <a href="#workshops" class="hover:text-cask-goldBright transition-colors">Workshops</a>
+          <a href="#sommelier" class="hover:text-cask-goldBright transition-colors">Pedido WhatsApp</a>
+          <a href="https://www.instagram.com/3079destilados/" target="_blank" rel="noopener noreferrer" class="text-cask-goldBright hover:underline">@3079destilados</a>
+        </div>
+
+        <!-- Endereço e Telefone -->
+        <div class="text-center md:text-right text-xs text-cask-muted space-y-1">
+          <p class="text-cask-ivory font-semibold">Av. Raimundo Cantuária, 5662 - Sala 01 • Lagoinha, Porto Velho - RO</p>
+          <p>WhatsApp: (69) 99303-3279 • Venda proibida para menores de 18 anos</p>
+        </div>
+
+      </div>
+
+      <!-- Aviso Legal de Consumo Responsável -->
+      <div class="mt-8 p-4 rounded-2xl bg-cask-graphite/60 border border-cask-border text-center text-xs text-cask-muted">
+        <strong class="text-cask-goldBright">BEBA COM MODERAÇÃO.</strong> A venda e o consumo de bebidas alcoólicas são proibidos para menores de 18 anos (Lei nº 13.106/2015). Se beber, não dirija.
+      </div>
+
+      <!-- Copyright & Créditos CONECTCORP -->
+      <div class="border-t border-cask-border mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-cask-muted">
+        <p>&copy; <span id="current-year">2026</span> 3079 Destilados. Todos os direitos reservados.</p>
+        <p class="font-semibold text-cask-ivory">Desenvolvido por <a href="https://www.conectcorp.com.br" target="_blank" rel="noopener noreferrer" class="text-cask-goldBright hover:underline">CONECTCORP</a> Desenvolvimento de Empresas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BOTÃO FLUTUANTE WHATSAPP ==================== -->
+  <a href="https://wa.me/5569993033279?text=Ol%C3%A1%2C%203079%20Destilados!%20Vim%20pelo%20site%20e%20gostaria%20de%20um%20atendimento."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Falar pelo WhatsApp com a 3079 Destilados"
+     class="whatsapp-pulse fixed bottom-5 right-5 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-lg transition-transform hover:scale-105 flex items-center justify-center">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== JAVASCRIPT INTERATIVO ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const WHATSAPP_PHONE = '5569993033279';
+
+      // 1. Ano dinâmico no rodapé
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // 2. Verificação de Maioridade (+18) com sessionStorage
+      const ageModal = document.getElementById('age-gate-modal');
+      const ageYesBtn = document.getElementById('age-yes-btn');
+      const ageNoBtn = document.getElementById('age-no-btn');
+      const ageUnderMsg = document.getElementById('age-under-msg');
+
+      try {
+        if (sessionStorage.getItem('3079_age_verified') === 'true' && ageModal) {
+          ageModal.classList.add('hidden');
+        }
+      } catch (e) {
+        // Ignora caso sessionStorage esteja indisponível
+      }
+
+      if (ageYesBtn && ageModal) {
+        ageYesBtn.addEventListener('click', () => {
+          ageModal.classList.add('hidden');
+          try {
+            sessionStorage.setItem('3079_age_verified', 'true');
+          } catch (e) {
+            // Ignora silenciosamente
+          }
+        });
+      }
+
+      if (ageNoBtn && ageUnderMsg) {
+        ageNoBtn.addEventListener('click', () => {
+          ageUnderMsg.classList.remove('hidden');
+        });
+      }
+
+      // 3. Menu Mobile
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      function toggleMobileMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', isHidden);
+        iconClose.classList.toggle('hidden', !isHidden);
+      }
+
+      if (mobileBtn) mobileBtn.addEventListener('click', toggleMobileMenu);
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // 4. Animação Reveal ao rolar
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+      // 5. Filtro Interativo da Curadoria
+      const catTabs = document.querySelectorAll('.cat-tab');
+      const curadoriaItems = document.querySelectorAll('.curadoria-item');
+
+      catTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const category = tab.getAttribute('data-category');
+
+          catTabs.forEach(t => {
+            t.classList.remove('bg-cask-gold', 'text-cask-obsidian', 'font-bold', 'active');
+            t.classList.add('bg-cask-graphite', 'border', 'border-cask-border', 'text-cask-ivory', 'font-semibold');
+          });
+          tab.classList.remove('bg-cask-graphite', 'border', 'border-cask-border', 'text-cask-ivory', 'font-semibold');
+          tab.classList.add('bg-cask-gold', 'text-cask-obsidian', 'font-bold', 'active');
+
+          curadoriaItems.forEach(item => {
+            const itemCats = item.getAttribute('data-cat') || '';
+            if (category === 'todos' || itemCats.includes(category)) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 6. Lista de Pedido / Consulta Rápida no Sommelier
+      const selectedItems = new Map();
+      const selectedListContainer = document.getElementById('selected-items-list');
+      const orderFeedback = document.getElementById('order-feedback');
+
+      function renderSelectedItems() {
+        if (!selectedListContainer) return;
+        if (selectedItems.size === 0) {
+          selectedListContainer.innerHTML = '<p class="italic text-xs text-cask-muted">Nenhum item selecionado ainda — você pode adicionar itens na Curadoria acima ou descrever o que procura abaixo.</p>';
+          return;
+        }
+
+        selectedListContainer.innerHTML = '';
+        selectedItems.forEach((qty, name) => {
+          const row = document.createElement('div');
+          row.className = 'flex items-center justify-between py-2 px-3 rounded-xl bg-cask-graphite border border-cask-border';
+          row.innerHTML = `
+            <span class="text-xs sm:text-sm font-medium text-cask-ivory pr-3">${qty}x ${name}</span>
+            <button type="button" data-remove-item="${name}" class="text-xs font-bold text-cask-goldBright hover:underline flex-shrink-0">
+              Remover
+            </button>
+          `;
+          selectedListContainer.appendChild(row);
+        });
+      }
+
+      if (selectedListContainer) {
+        selectedListContainer.addEventListener('click', (e) => {
+          const btn = e.target.closest('button[data-remove-item]');
+          if (!btn) return;
+          const name = btn.getAttribute('data-remove-item');
+          selectedItems.delete(name);
+          renderSelectedItems();
+        });
+      }
+
+      document.querySelectorAll('.add-order-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const itemName = btn.getAttribute('data-item-name');
+          selectedItems.set(itemName, (selectedItems.get(itemName) || 0) + 1);
+          renderSelectedItems();
+
+          const sommelierSec = document.getElementById('sommelier');
+          if (sommelierSec) {
+            sommelierSec.scrollIntoView({ behavior: 'smooth' });
+          }
+          if (orderFeedback) {
+            orderFeedback.textContent = `"${itemName}" adicionado à sua lista! Complete seu nome abaixo para enviar pelo WhatsApp.`;
+            orderFeedback.classList.remove('hidden');
+          }
+        });
+      });
+
+      const clearListBtn = document.getElementById('clear-list-btn');
+      if (clearListBtn) {
+        clearListBtn.addEventListener('click', () => {
+          selectedItems.clear();
+          renderSelectedItems();
+          if (orderFeedback) orderFeedback.classList.add('hidden');
+        });
+      }
+
+      // 7. Envio do Pedido para o WhatsApp (5569993033279)
+      const sommelierForm = document.getElementById('sommelier-order-form');
+      if (sommelierForm) {
+        sommelierForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('customer-name').value.trim();
+          const mode = document.getElementById('service-mode').value;
+          const notes = document.getElementById('customer-notes').value.trim();
+
+          if (!name) {
+            orderFeedback.textContent = 'Por favor, informe seu nome antes de enviar a solicitação.';
+            orderFeedback.classList.remove('hidden');
+            return;
+          }
+
+          let itemsBlock = '';
+          if (selectedItems.size > 0) {
+            const lines = [];
+            selectedItems.forEach((qty, item) => lines.push(`• ${qty}x ${item}`));
+            itemsBlock = `\n*Itens Selecionados:*\n${lines.join('\n')}\n`;
+          }
+
+          const message =
+            `Olá, *3079 Destilados*! Meu nome é *${name}*.\n` +
+            `Vim pelo site oficial e gostaria de solicitar atendimento:\n\n` +
+            `*Modalidade:* ${mode}\n` +
+            itemsBlock +
+            (notes ? `\n*Observações / Preferência:* ${notes}\n` : '') +
+            `\nAguardo o retorno!`;
+
+          const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+          orderFeedback.textContent = 'Abrindo WhatsApp da 3079 Destilados com sua solicitação...';
+          orderFeedback.classList.remove('hidden');
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 8. Copiar Endereço Completo
+      const copyAddrBtn = document.getElementById('copy-address-btn');
+      const copyAddrLabel = document.getElementById('copy-address-label');
+      if (copyAddrBtn) {
+        copyAddrBtn.addEventListener('click', () => {
+          const address = 'Av. Raimundo Cantuária, nº 5662 - Sala 01 - Lagoinha, Porto Velho - RO, CEP 76829-726';
+          const temp = document.createElement('textarea');
+          temp.value = address;
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand('copy');
+            copyAddrLabel.textContent = 'Endereço copiado!';
+            setTimeout(() => {
+              copyAddrLabel.textContent = 'Copiar endereço completo';
+            }, 2500);
+          } catch (err) {
+            copyAddrLabel.textContent = 'Av. Raimundo Cantuária, 5662';
+          }
+          document.body.removeChild(temp);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
